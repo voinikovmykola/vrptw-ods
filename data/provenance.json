@@ -1,0 +1,468 @@
+{
+  "conversion": {
+    "group_order": "numeric order of the labels GPV1.1 ... GPV60.1",
+    "missing_hour": "powered",
+    "schedule_sha256": "SHA-256 of the day schedule as JSON with sorted keys and separators (',', ':')",
+    "slots": "hour h (1-24) gives slots 2h-2 and 2h-1 of 30 min; 1 = powered",
+    "states": {
+      "first": [
+        0,
+        1
+      ],
+      "maybe": [
+        1,
+        1
+      ],
+      "mfirst": [
+        1,
+        1
+      ],
+      "msecond": [
+        1,
+        1
+      ],
+      "no": [
+        0,
+        0
+      ],
+      "second": [
+        1,
+        0
+      ],
+      "yes": [
+        1,
+        1
+      ]
+    }
+  },
+  "days": {
+    "2026-10-16": {
+      "final": {
+        "commit": "8143d2480ea981c2292551248ba83c7b1e3d0603",
+        "committed_at": "2026-10-16T20:57:51Z",
+        "groups": 60,
+        "raw_sha256": "f940ba62284a65d6c7e5ed0fb44b05f915a0ee85655a7680e69ee32c9079ad85",
+        "schedule_sha256": "1dc06d06d79cf4dddc631a64467ad3c544737f18c9192388ccfcc4c41129e6c0"
+      }
+    },
+    "2026-10-17": {
+      "final": {
+        "commit": "559758165c943837afe4607484fe6e44501fbe5b",
+        "committed_at": "2026-10-17T20:58:30Z",
+        "groups": 60,
+        "raw_sha256": "9ecff944d19a15a699d60d387f3dddfa6d04cf118e88b2d643ddc19ba11873b8",
+        "schedule_sha256": "5530c7e9ef8f53e2ae00205e98d0a7208c3d4e347ec028dfd611718004e97498"
+      },
+      "morning": {
+        "commit": "4beaa52427b3faf0e57f17fdca0ecb05c7e7601c",
+        "committed_at": "2026-10-17T05:27:43Z",
+        "groups": 60,
+        "raw_sha256": "bfbfc0899c14a784b8e09688a0b54fee55184b3b406c774209c29392a26ae581",
+        "schedule_sha256": "5530c7e9ef8f53e2ae00205e98d0a7208c3d4e347ec028dfd611718004e97498"
+      }
+    },
+    "2026-10-18": {
+      "final": {
+        "commit": "7189d65131ff3f5ce317525d94d7758e0e55e764",
+        "committed_at": "2026-10-18T20:58:23Z",
+        "groups": 60,
+        "raw_sha256": "e25da54a60834b7213497230b580684ee63704881f90cf5bee55e0a184a7a50a",
+        "schedule_sha256": "bb6a72a5e881cb1bcc92370ec2ddc2fe0f03bb26e1bbffffb21a6b7679e1b1d3"
+      }
+    },
+    "2026-10-19": {
+      "final": {
+        "commit": "42eac059c240b86042a08be446adab4eb2d65940",
+        "committed_at": "2026-10-19T20:58:28Z",
+        "groups": 60,
+        "raw_sha256": "114fdfa81522d097ecb6ee3d6ad562518e005b22cd76c0772852fef165c02d67",
+        "schedule_sha256": "453a8adcc0256f90d363f2e37fa128434a87348a06080ae8cff87a255f2692df"
+      }
+    },
+    "2026-10-20": {
+      "final": {
+        "commit": "56619a7a0b374074c253377d1f6afe5c16a7c427",
+        "committed_at": "2026-10-20T20:58:36Z",
+        "groups": 60,
+        "raw_sha256": "28c04a836494b33c8f31ffc3f57782d48940ab79022559d594e36ae657f18e36",
+        "schedule_sha256": "fa62d83d6e42c52dbefe801f15683107f1a52239fb7fa5e2102be01b94537d30"
+      }
+    },
+    "2026-10-21": {
+      "final": {
+        "commit": "79398f17ffdceebdf55c2022cf088de92fb0eb29",
+        "committed_at": "2026-10-21T20:58:09Z",
+        "groups": 60,
+        "raw_sha256": "05e766845fda554aa3281665252c2ab9305367ac797181f2a621aed7ff2b9ca3",
+        "schedule_sha256": "df120e7cb438412b118497755bd2d8f0a4c45a360f73ca35db85b7a61f133b98"
+      }
+    },
+    "2026-10-22": {
+      "final": {
+        "commit": "95d326ab94da7bc01e2ce63bd75f6bc0cd1222d5",
+        "committed_at": "2026-10-22T20:58:33Z",
+        "groups": 60,
+        "raw_sha256": "7e0bea2946fd49d397d7522b54a9d4250d69b40762f082fb3ae5505a68b9dc6a",
+        "schedule_sha256": "8baf2210bbb6e3ba61909693d00f121858ddaf0508fe8c6c0d3701503e752656"
+      }
+    },
+    "2026-10-23": {
+      "final": {
+        "commit": "e163d779dcfe75982ed5af8801b44e4c9a8ba57d",
+        "committed_at": "2026-10-23T20:58:34Z",
+        "groups": 60,
+        "raw_sha256": "d1aad69387a60a0157e5387ff300958322efece5e298167e033874da426f0e1c",
+        "schedule_sha256": "7b3c89a40dba3abc62e897cf5d48c5361cce91fed37685710a493215b553e954"
+      }
+    },
+    "2026-10-24": {
+      "final": {
+        "commit": "cb2f9bff5b61c2dd825d1d219a995e6cd3fe60da",
+        "committed_at": "2026-10-24T20:58:09Z",
+        "groups": 60,
+        "raw_sha256": "a73e4891874e8f149470e5c9ef2ddc76a8c9c9094dad74c217c9f3678d9c4e7f",
+        "schedule_sha256": "1351da4f5024961c5efea5f22c6d8ff1f7604a7250bdaee9b62a36d1c663c161"
+      }
+    },
+    "2026-10-25": {
+      "final": {
+        "commit": "4b002d0af8f485b3790cb8aaceab383c00c79274",
+        "committed_at": "2026-10-25T21:57:36Z",
+        "groups": 60,
+        "raw_sha256": "c7a9d30d98cc502c54a45995b4354a1585407f1ab15f3795c6a697f1d71753ca",
+        "schedule_sha256": "a72b4fde5e7b72930477f218b36aebf1a72c119ca4b85ff72d36e2bf5c92783e"
+      }
+    },
+    "2026-10-26": {
+      "final": {
+        "commit": "684c32e9d79ccdd1a81af07664157edbb24c0255",
+        "committed_at": "2026-10-26T21:58:35Z",
+        "groups": 60,
+        "raw_sha256": "b02956d128d90d8e6cdce8deecb06e339d8ea0eb7ac49a18a450317656411ef1",
+        "schedule_sha256": "054c7e9d76036f50e8891133bd2859e2e87a8820df59413539e317db9aa8109a"
+      }
+    },
+    "2026-10-27": {
+      "final": {
+        "commit": "d1ef0baea798e6b146b092a869318db9e63e4920",
+        "committed_at": "2026-10-27T21:58:08Z",
+        "groups": 60,
+        "raw_sha256": "16e6bbe12efa3dfe241adea3ace8177350ba908b7c1a237553379d2035733118",
+        "schedule_sha256": "68385c03734039c95dbf214cf6ab209d4fdec0734329423984f0b746c0be5b38"
+      }
+    },
+    "2026-10-28": {
+      "final": {
+        "commit": "02aa3ebd58e255e10a616cf690488cc98650e773",
+        "committed_at": "2026-10-28T21:58:02Z",
+        "groups": 60,
+        "raw_sha256": "9c8b761f4c7077440116c30e088f50f7f6a7f58c0b4a78ec885eff272146445a",
+        "schedule_sha256": "20b8755b212b4fa906d177e5a708f1bd3784e408cd3ed77a7672736eaadd9f1b"
+      }
+    },
+    "2026-10-29": {
+      "final": {
+        "commit": "2ccb5dc872fa7bf4ae09ad6f420eb55050416f2f",
+        "committed_at": "2026-10-29T21:58:10Z",
+        "groups": 60,
+        "raw_sha256": "1b0f6a47e3c1615f8c03a38d62443bf428f71d10b7e59d5fee5cca669f7094d2",
+        "schedule_sha256": "59cedcd4fb46b40bcfd3b4bfb2dffb012f68061d7915cf6b0e2b6878e0bf695e"
+      }
+    },
+    "2026-10-30": {
+      "final": {
+        "commit": "59cc42fc788cbc75f98f59b240c4011b76c03c30",
+        "committed_at": "2026-10-30T21:58:07Z",
+        "groups": 60,
+        "raw_sha256": "0ea5e8f8921b99019c4d19841aacbe62ac28873f5ea1a84b78a01fcbfdb5c51e",
+        "schedule_sha256": "cac36dc8bab0d37c543069e07ceea5f60d1ea8b168365333112ce6eee5a42258"
+      }
+    },
+    "2026-10-31": {
+      "final": {
+        "commit": "e15ea6538b25441153169a4b4e8f6f11073317d3",
+        "committed_at": "2026-10-31T21:58:05Z",
+        "groups": 60,
+        "raw_sha256": "3b758a879a671d2055632edadb7a71b7d27645225464a2dbc66e706f29f2d5ad",
+        "schedule_sha256": "a7488a4bc8e90835373e5f632553d80988767d74bcb312aedd52cdceb476eafe"
+      }
+    },
+    "2026-11-01": {
+      "final": {
+        "commit": "cb0623558392dcd784e9d3da0888e5a9601541a2",
+        "committed_at": "2026-11-01T21:58:12Z",
+        "groups": 60,
+        "raw_sha256": "88c54287945263786553d88c2acc78f8157bf1d0664de5e3b6910da18e617bf3",
+        "schedule_sha256": "a6bee01561b6ba925c2783910afae2e1fdea72dcc8f5a48aa27d0759aea6d595"
+      }
+    },
+    "2026-11-02": {
+      "final": {
+        "commit": "8f22f5a34d675bdc641e4aab31fd22c6900f85b1",
+        "committed_at": "2026-11-02T21:53:46Z",
+        "groups": 60,
+        "raw_sha256": "eb8f4ace853f88a6c005201c9bdf5bacd24469e7b49ddb29e42edc8e2e5b17e3",
+        "schedule_sha256": "52ca69d9cefebe67b209b91fddaeb8ba05d082bccab3766094f22ece1bca00e4"
+      }
+    },
+    "2026-11-03": {
+      "final": {
+        "commit": "164339b4490fdb8f7a2ba5c54ea74d1e387204c3",
+        "committed_at": "2026-11-03T21:58:30Z",
+        "groups": 60,
+        "raw_sha256": "b40c28aae510c29ba9147396d39d6240663430ac578a0603f16153f42525c249",
+        "schedule_sha256": "8ba557893229be2669d44292c3ec772ecec9d3445eabc7470c01994dd8e21729"
+      }
+    },
+    "2026-11-04": {
+      "final": {
+        "commit": "6e905f21335ff9c84aa67d79082213bc05436a1d",
+        "committed_at": "2026-11-04T21:58:08Z",
+        "groups": 60,
+        "raw_sha256": "732a9336890d8543d098e48ca9582c64a30a60d8a1a1cb2c8186340369c57ae7",
+        "schedule_sha256": "36d1c0c520c8bbed888cdc32fad6af619fd008c76090337d6461e7f1e3cdf8d7"
+      }
+    },
+    "2026-11-05": {
+      "final": {
+        "commit": "4f48a7fdc2b463c344b5eca9daf9ef85bb594035",
+        "committed_at": "2026-11-05T21:58:22Z",
+        "groups": 60,
+        "raw_sha256": "6a8ea299578d2a94458f7d90abb073efd09a89f259ad24ca72848a95a7c9914b",
+        "schedule_sha256": "1495f2f21d126370acba857222c7231a9bffe031615e9617683e16de1b79d38f"
+      }
+    },
+    "2026-11-06": {
+      "final": {
+        "commit": "1fb448d10565ec5fccef30709ba2d9a501fbd6fa",
+        "committed_at": "2026-11-06T21:58:11Z",
+        "groups": 60,
+        "raw_sha256": "f148649c140cda2b9fae9821bd8181dee6c550a108e5e720a04d2a989d343e59",
+        "schedule_sha256": "19f84da67a3f589913a07d632ff266b6169b6efb67057601d4061783212962cf"
+      }
+    },
+    "2026-11-07": {
+      "final": {
+        "commit": "82c9e41742b5ed316a290ee94cde573f46dfd381",
+        "committed_at": "2026-11-07T21:58:06Z",
+        "groups": 60,
+        "raw_sha256": "35ebffd5abf9d9c50fc685f8c9b67e6fc382dbe5215d06b84c359d9e056fd1f8",
+        "schedule_sha256": "661dba83506a939f6913f989aeeeedc33c5d7cc5c32ef87d80f50298e4555d20"
+      },
+      "morning": {
+        "commit": "1a5b494c5aa789ff49fa28df2d025dacfa656e35",
+        "committed_at": "2026-11-07T06:27:45Z",
+        "groups": 60,
+        "raw_sha256": "988af57ae7bc11d85342b45ca5ea5f2ee6785685356f48f336612c29267f2db4",
+        "schedule_sha256": "85d1fd2b00bdddebd4d7944b5eda9ba1631b91e157903ad9b97a3387b854d239"
+      }
+    },
+    "2026-11-08": {
+      "final": {
+        "commit": "388883019c6a73c9665d94a67e1ec9375ca2e58e",
+        "committed_at": "2026-11-08T21:58:29Z",
+        "groups": 60,
+        "raw_sha256": "6a72ed572d85f176d0ce1b5823ebe5c73bba4a082981d88606ea99f5ef8dc121",
+        "schedule_sha256": "6fff5e95e6bf35963d1ae9adaa83d58774c5382f105b1e8dbe850596a892acc7"
+      }
+    },
+    "2026-11-09": {
+      "final": {
+        "commit": "8b44823fe52654cfd379882f1a0b8750b8ca6f55",
+        "committed_at": "2026-11-09T21:58:50Z",
+        "groups": 60,
+        "raw_sha256": "e1ea17bc483cd2490fc0cc2d7f072f33255a5660bec2c2ead454a8d471620532",
+        "schedule_sha256": "67428c105eaeb89c9e54957fb7944afdb178dfe4526928f5ec7ace1f14bef0f1"
+      }
+    },
+    "2026-11-10": {
+      "final": {
+        "commit": "017fe610668854cb3477f2b76e3645587153c365",
+        "committed_at": "2026-11-10T21:58:18Z",
+        "groups": 60,
+        "raw_sha256": "4217f1ad9d4e86141dd9cd8e4210e9eabebc4cf096873b39b9dd250449ab6b02",
+        "schedule_sha256": "ae5ef27eff26ff27138de614b4bdaef081f45af1de747aa76f003d85ba380519"
+      }
+    },
+    "2026-11-11": {
+      "final": {
+        "commit": "db086b1ab124d532d0987a4864d6eb54e87e5ac8",
+        "committed_at": "2026-11-11T21:57:56Z",
+        "groups": 60,
+        "raw_sha256": "75e16df5ac8764ad789ce1e0a6cf76c2d363011c76875d075f6efb2fe5b74fa7",
+        "schedule_sha256": "f4fef27d7059480104ce29442d9108fcbfdfcfb77bbc49702ac41de4f55683da"
+      }
+    },
+    "2026-11-12": {
+      "final": {
+        "commit": "e6ac1b8aee973d9e403b8802939aa7ba6cf61b08",
+        "committed_at": "2026-11-12T21:58:27Z",
+        "groups": 60,
+        "raw_sha256": "82dc4f905c639a3c65db4414cf45212b7626fb7f70b536f206e98edcd13cadb9",
+        "schedule_sha256": "f51ea09629de651f8726f7e68e773fdaecbaebfc9fa755a10bec371bda262753"
+      }
+    },
+    "2026-11-13": {
+      "final": {
+        "commit": "6998bc84e422fe6fbafc0dcfb30e0d071f89f516",
+        "committed_at": "2026-11-13T21:57:43Z",
+        "groups": 60,
+        "raw_sha256": "e41221ac4064ea6b8cd24a3a9b974e682101f626ae2f1ec4dedcafe8a8bdbe52",
+        "schedule_sha256": "78d5144d5a37c9992c9c18923e03a2b04b68be84d275e1225207c2c455939880"
+      }
+    },
+    "2026-11-14": {
+      "final": {
+        "commit": "bba447f5fc829904e2ffec0b373bd3ded9a146ba",
+        "committed_at": "2026-11-14T21:57:58Z",
+        "groups": 60,
+        "raw_sha256": "285257d2433915f59cfe4ad969839a4a90da3e09dc48264931f97beddac532b1",
+        "schedule_sha256": "4c31f11fc12f10cab4e0f1ade967010cc15f9de61589611dd4dd7899dab507f3"
+      }
+    },
+    "2026-11-15": {
+      "final": {
+        "commit": "6a9e7328d0e7c79ab3daff9f0209e4febb86b2bb",
+        "committed_at": "2026-11-15T21:58:12Z",
+        "groups": 60,
+        "raw_sha256": "70271f7844ef400c104713ab5ec3ead9f118b6f71b2f649da79af6bb60b6f37d",
+        "schedule_sha256": "f27d3d81d2168709cf379462cb16addf6604d3e45e9e3e383d4714dbabfebc4e"
+      }
+    },
+    "2026-11-16": {
+      "final": {
+        "commit": "3ad9896efaff4fd685e7769df298aa37dee366d5",
+        "committed_at": "2026-11-16T21:58:03Z",
+        "groups": 60,
+        "raw_sha256": "730f46a89a9cdf09ec038e5f3cb7a4dc6a872d0b89fedea2ee983aec773d4582",
+        "schedule_sha256": "ead84d71cfc3a856065a36b61243697b8b20151498931d4bd0ee04a100ee51e2"
+      }
+    },
+    "2026-11-17": {
+      "final": {
+        "commit": "9666f33954697b6c709de468a71eac0455edb048",
+        "committed_at": "2026-11-17T21:58:08Z",
+        "groups": 60,
+        "raw_sha256": "9d1f7941952e0c7c2a1f18e9b7802a860d9a766b0c55fb15bd4342e635a72cb8",
+        "schedule_sha256": "78d0af461f42714f92a8149bc509be73c0040f450dea90867910c97364f0bc2e"
+      }
+    },
+    "2026-11-18": {
+      "final": {
+        "commit": "d7cb51346521f04008588ea35e3e7d6400fb351c",
+        "committed_at": "2026-11-18T21:58:41Z",
+        "groups": 60,
+        "raw_sha256": "31f753734d1c3c4d214e8d9fefdce75f614f4beeb3b5f721a618b34119808781",
+        "schedule_sha256": "1e25ab9d7b73d20e3ead95f3b64301b9bc9376868e5d54510c88a9d437294e26"
+      }
+    },
+    "2026-11-19": {
+      "final": {
+        "commit": "7645345ceb5cf13da33c40458e1e6b616e309857",
+        "committed_at": "2026-11-19T21:58:02Z",
+        "groups": 60,
+        "raw_sha256": "e934c84d9d5054ae23aa0dd393c0e1c49ee4b9dc9d9dca0fdeb09febb633fbfc",
+        "schedule_sha256": "b48432f22c4a7b45f871a48d0dc75e894f225af6f656e276c9dea27bc2591f01"
+      }
+    },
+    "2026-11-20": {
+      "final": {
+        "commit": "f2f26866839f8c3269ee0fbfef0b672c5ebd2a8f",
+        "committed_at": "2026-11-20T21:57:54Z",
+        "groups": 60,
+        "raw_sha256": "447418409fba7889f1d683ecf949d19bc96ee9211ce06e1b949c1e8b7f28d045",
+        "schedule_sha256": "5b5971890c73ba2e2ff8f6bdd04fd5ee48b3ccb79d7516741a9797bd159968e8"
+      }
+    },
+    "2026-11-21": {
+      "final": {
+        "commit": "b4028a39d182ffc00b01ce86b5abb60d90d975eb",
+        "committed_at": "2026-11-21T21:57:58Z",
+        "groups": 60,
+        "raw_sha256": "8ef0f3898e6a51db7cd2abccdbef86218e8777b37d253fd946da89b1e3c50281",
+        "schedule_sha256": "8592f745016ca0e11fdad10fa1415d2cfd49e34254bcec1608c92b94021123d6"
+      }
+    },
+    "2026-11-22": {
+      "final": {
+        "commit": "3320b76b394f10fd86a0aa1aaa0aee7147cd52f1",
+        "committed_at": "2026-11-22T21:57:57Z",
+        "groups": 60,
+        "raw_sha256": "845ad9b509291b7f83df0a676c172c9cc6982d699e965da5a31dd60533e0e723",
+        "schedule_sha256": "8f20cd20ed045ddfcff4530a398263116e5cfc60a35e4d0a244528b60e6207a0"
+      }
+    },
+    "2026-11-23": {
+      "final": {
+        "commit": "0207dd5b8b3f2ad7aa86aae98eccbfb002b849fb",
+        "committed_at": "2026-11-23T21:57:49Z",
+        "groups": 60,
+        "raw_sha256": "5a60d930cd61cd54cd34a2f7516995373ea553bebbcb97240cefe1185d57a58b",
+        "schedule_sha256": "325d4bb6d15affdbe8224b1376f7dd1bf1d99145bca15d0e4398aab489c9db52"
+      }
+    },
+    "2026-11-24": {
+      "final": {
+        "commit": "9dd2fcfde75e71a2cf18152928751d19b8c244d0",
+        "committed_at": "2026-11-24T21:57:55Z",
+        "groups": 60,
+        "raw_sha256": "af7a721e5c7faca960b1b3a1e5a9e9d7e8a2333e3534930a0acbf62d517ad87a",
+        "schedule_sha256": "e7a36e383e94844281ea2e1c95fb61b8cb29aa12feeb219584906469868f0f1d"
+      },
+      "morning": {
+        "commit": "60015caac21f5428e98fbec5ad5b64ae11a30889",
+        "committed_at": "2026-11-24T06:28:24Z",
+        "groups": 60,
+        "raw_sha256": "49441ca3e76eddc96f0f24f019ba600e78c5e1f8123585b93126f43a5d2eaab6",
+        "schedule_sha256": "e7a36e383e94844281ea2e1c95fb61b8cb29aa12feeb219584906469868f0f1d"
+      }
+    },
+    "2026-11-25": {
+      "final": {
+        "commit": "6f0c17cab253c7297b661af38d1e93724a4bfbe3",
+        "committed_at": "2026-11-25T21:58:05Z",
+        "groups": 60,
+        "raw_sha256": "a0e035d80edeeeda9d388f92d4d02bdf858954997a46c667469981394140fba4",
+        "schedule_sha256": "2b8b2bdf3be9bd29e49478298b70882ba3f0c6b93d0c57a58a3d163f2de3bb34"
+      }
+    },
+    "2026-11-26": {
+      "final": {
+        "commit": "de68cc0adb7f727fb103041f16c51a866568a432",
+        "committed_at": "2026-11-26T21:58:12Z",
+        "groups": 60,
+        "raw_sha256": "f4b0ee8a0db9d77b7ed66aa33053937b62feb0356bc5c88939f87307fc3fb3f4",
+        "schedule_sha256": "061b3b2afb8c1f00c3965fa461b76536a7b5e7e2aa227662c22a3254c3359ebd"
+      }
+    },
+    "2026-11-27": {
+      "final": {
+        "commit": "8314dd52ecc3931798b97268bd6b49b82e9a768a",
+        "committed_at": "2026-11-26T22:33:05Z",
+        "groups": 60,
+        "raw_sha256": "ceb3480a1fa8be10ac397553295faa453c18ded776c5dec13a85a5d87f513f43",
+        "schedule_sha256": "5c941bbc12b2a6d44ad25f79cc7f6de623cb4c9599cacc8ff4f22012fac02d82"
+      }
+    }
+  },
+  "scenario_days": {
+    "mild": "2026-10-17",
+    "moderate": "2026-11-24",
+    "severe": "2026-11-07"
+  },
+  "snapshot": "2026-11-26T22:33:05+00:00",
+  "source": {
+    "copyright": "Copyright (c) 2025 Alexander Tartmin",
+    "file": "data/kyiv.json",
+    "former_repository": "https://github.com/Baskerville42/outage-data-ua",
+    "license": "MIT",
+    "primary_source": "schedules of the Kyiv distribution system operator (DSO), republished by outage-data-ua",
+    "raw_url": "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/{commit}/data/kyiv.json",
+    "repository": "https://github.com/uapowerguardkit/outage-data-ua",
+    "section": "fact"
+  },
+  "versions": {
+    "final": "last commit of data/kyiv.json on the day, Kyiv time, not later than the snapshot",
+    "morning": "last commit at or before 08:30 Kyiv time (depot departure); scenario days only"
+  }
+}

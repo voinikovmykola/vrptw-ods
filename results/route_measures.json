@@ -1,0 +1,21 @@
+{
+  "route_F_max": 239.0,
+  "route_F_median": 27.0,
+  "route_F_p90": 110.5,
+  "route_measures": {
+    "consecutive_pairs": 13094,
+    "planned_floors_total": 14139.0,
+    "planners": [
+      "P1",
+      "P2",
+      "P2w"
+    ],
+    "route_F_mean": 42.4064039408867,
+    "routes": 406,
+    "same_building_pairs": 1316,
+    "same_building_saved_floors_upper_bound": 400.0,
+    "stair_deliveries_planned": 1968
+  },
+  "same_building_consecutive_pct": 10.050404765541469,
+  "same_building_floor_saving_pct": 2.8290543885706203
+}

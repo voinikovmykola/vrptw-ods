@@ -1,0 +1,38 @@
+# Matplotlib style for CCT figures. Usage: plt.style.use("journal/cct.mplstyle")
+# Full width = 16.6 cm (6.54 in); half width ~ 8 cm (3.15 in).
+figure.figsize      : 6.54, 3.2
+figure.dpi          : 150
+savefig.dpi         : 600
+savefig.bbox        : tight
+savefig.pad_inches  : 0.02
+savefig.format      : pdf
+
+font.family         : serif
+font.serif          : Times New Roman, Times, Nimbus Roman, DejaVu Serif
+mathtext.fontset    : stix
+font.size           : 8
+axes.titlesize      : 8
+axes.labelsize      : 8
+xtick.labelsize     : 7.5
+ytick.labelsize     : 7.5
+legend.fontsize     : 7.5
+
+axes.spines.top     : False
+axes.spines.right   : False
+axes.linewidth      : 0.6
+axes.grid           : True
+axes.grid.axis      : y
+grid.color          : 0.88
+grid.linewidth      : 0.5
+axes.prop_cycle     : cycler('color', ['000000', '0072B2', 'D55E00', '009E73']) + cycler('linestyle', ['-', '--', '-.', ':']) + cycler('marker', ['o', 's', '^', 'D'])
+
+lines.linewidth     : 1.1
+lines.markersize    : 3.5
+xtick.major.width   : 0.6
+ytick.major.width   : 0.6
+xtick.direction     : out
+ytick.direction     : out
+
+legend.frameon      : False
+legend.loc          : best
+legend.handlelength : 2.2

@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: >-
+  Vehicle routing with time windows and outage-dependent service times:
+  code and data
+doi: 10.5281/zenodo.24800929
+repository-code: https://github.com/voinikovmykola/vrptw-ods
+message: If you use this code or data, please cite this archived release.
+type: software
+authors:
+  - given-names: Mykola
+    family-names: Voinikov
+    orcid: https://orcid.org/0000-0001-7961-5312
+    affiliation: >-
+      Department of Computer Science, Kyiv National Economic University named
+      after Vadym Hetman
+abstract: >-
+  Code, instances and results for a study of delivery routing in multi-story
+  residential buildings under scheduled power outages, during which elevators
+  do not work and service time depends on the floor and on the outage schedule
+  of the building. The archive contains the exact route timing procedures
+  (earliest completion with two candidate starts per customer, and a label
+  procedure for the stair-effort objective), a ruin-and-recreate local search
+  with seven planners, the 45 semi-synthetic instances of the main experiment,
+  the sensitivity, schedule-deviation, schedule-revision and settings checks,
+  enumeration oracles and tests, and the scripts that reproduce the table,
+  figures and numbers of the article. The outage schedules of the Kyiv outage
+  groups are not redistributed; a script downloads them from outage-data-ua at
+  pinned commits and verifies their SHA-256.
+keywords:
+  - vehicle routing
+  - time windows
+  - time-dependent service times
+  - power outages
+  - elevators
+  - last-mile delivery
+  - route timing
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-03
+references:
+  - type: software
+    title: outage-data-ua
+    authors:
+      - given-names: Alexander
+        family-names: Tartmin
+    license: MIT
+    url: https://github.com/uapowerguardkit/outage-data-ua

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outage-vrptw"
+version = "1.0.0"
+description = "Vehicle routing with time windows and outage-dependent service times: code and data"
+authors = [{ name = "Mykola Voinikov" }]
+license = "MIT"
+requires-python = "~=3.12.0"
+# The versions of the experiments; see requirements.txt.
+dependencies = [
+    "numpy==2.5.5",
+    "numba==0.68.1",
+    "llvmlite==0.50.0",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0", "hypothesis==6.170.17", "ruff==0.17.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+outage_vrptw = ["cct.mplstyle"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "scripts", "tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# pycodestyle, Pyflakes, isort, flake8-bugbear, pyupgrade
+select = ["E", "W", "F", "I", "B", "UP"]
+# zip(x, x[1:]) pairs are intended.
+ignore = ["B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["outage_vrptw"]

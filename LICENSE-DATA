@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Mykola Voinikov
+
+The following parts of this archive are licensed under CC BY 4.0:
+
+  instances/   the 45 semi-synthetic instances of the main experiment
+  results/     the result files, tables and numbers.json
+  figures/     Figs. 1-2 of the article (Fig. 1 is drawn from the outage schedules of outage-data-ua, see NOTICE)
+  docs/ and the Markdown documentation (README.md, REPRODUCIBILITY.md,
+  CHANGELOG.md)
+
+data/provenance.json records facts about third-party files (URLs, commit
+identifiers, checksums) and is provided under the same terms.
+
+You are free to share and adapt this material for any purpose, provided you
+give appropriate credit, provide a link to the license, and indicate if
+changes were made. Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The outage schedules themselves are not part of this archive and are not
+covered by this license (see NOTICE). The code is licensed under the MIT
+License (see LICENSE).

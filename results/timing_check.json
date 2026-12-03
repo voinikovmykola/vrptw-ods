@@ -1,0 +1,43 @@
+{
+  "long_routes": {
+    "long_routes": 3000,
+    "max_labels_long": 9
+  },
+  "scenario": {
+    "max_labels": 4,
+    "n_dp_mismatch": 0,
+    "n_es_worse": 6,
+    "n_feasible": 2738,
+    "n_label_checks": 9840,
+    "n_label_w0_mismatch": 0,
+    "n_mismatch": 0,
+    "n_routes": 6000
+  },
+  "seed": 20261127,
+  "synthetic": {
+    "max_labels": 4,
+    "n_dp_mismatch": 0,
+    "n_es_worse": 52,
+    "n_feasible": 2346,
+    "n_label_checks": 9384,
+    "n_label_w0_mismatch": 0,
+    "n_mismatch": 0,
+    "n_routes": 6000
+  },
+  "total": {
+    "max_labels": 4,
+    "n_dp_mismatch": 0,
+    "n_es_worse": 58,
+    "n_feasible": 5084,
+    "n_label_checks": 19224,
+    "n_label_w0_mismatch": 0,
+    "n_mismatch": 0,
+    "n_routes": 12000
+  },
+  "weights": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ]
+}

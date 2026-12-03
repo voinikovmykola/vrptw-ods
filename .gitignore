@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.nbi
+*.nbc
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.DS_Store
+
+# Working directories of reproduce.py; the archived results are in results/.
+reproduced/
+quick/
+rerun/
+
+# Downloaded by scripts/fetch_schedules.py, not redistributed (see NOTICE).
+data/schedules.json

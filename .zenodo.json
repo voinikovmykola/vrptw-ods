@@ -1,0 +1,29 @@
+{
+  "upload_type": "software",
+  "title": "Vehicle routing with time windows and outage-dependent service times: code and data",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Voinikov, Mykola",
+      "orcid": "0000-0001-7961-5312",
+      "affiliation": "Department of Computer Science, Kyiv National Economic University named after Vadym Hetman"
+    }
+  ],
+  "description": "<p>Code, instances and results for the article on vehicle routing with time windows and outage-dependent service times (Kyiv scenario). Code: MIT; instances, results and figures: CC BY 4.0. The outage schedules are not redistributed; scripts/fetch_schedules.py downloads them from outage-data-ua (MIT, Copyright (c) 2025 Alexander Tartmin) at the commits recorded in data/provenance.json. See README.md and REPRODUCIBILITY.md.</p>",
+  "license": "MIT",
+  "keywords": [
+    "vehicle routing",
+    "time windows",
+    "time-dependent service times",
+    "power outages",
+    "elevators",
+    "last-mile delivery"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/uapowerguardkit/outage-data-ua",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}
